@@ -66,7 +66,7 @@ export default function Footer() {
             </h4>
             <div className="space-y-4">
               <a
-                href="tel:+2349031347876"
+                href="tel:+2348138933855"
                 className="flex items-center gap-3 text-white/50 hover:text-white transition-colors group"
               >
                 <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center shrink-0 group-hover:bg-fiy-orange/15">
@@ -74,7 +74,7 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-xs text-white/30">Phone</p>
-                  <p className="text-sm font-medium">+234 903 134 7876</p>
+                  <p className="text-sm font-medium">+234 813 893 3855</p>
                 </div>
               </a>
               <a
@@ -98,11 +98,11 @@ export default function Footer() {
                 <div>
                   <p className="text-xs text-white/30">Address</p>
                   <p className="text-sm font-medium leading-relaxed">
-                    32 Darlington Street,
+                    32 Darlington St,
                     <br />
-                    Mokola, Ibadan,
+                    Mokola Hill, Ibadan 200282,
                     <br />
-                    Oyo State, Nigeria
+                    Oyo, Nigeria
                   </p>
                 </div>
               </div>

@@ -66,7 +66,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="tel:+2349031347876"
+              href="tel:+2348138933855"
               className={`flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
                 scrolled
                   ? 'bg-fiy-blue text-white hover:bg-fiy-blue-dark'
@@ -106,11 +106,11 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+2349031347876"
+            href="tel:+2348138933855"
             className="flex items-center justify-center gap-2 mt-3 py-3 bg-fiy-blue text-white rounded-xl font-semibold"
           >
             <Phone size={16} />
-            Call +234 903 134 7876
+            Call +234 813 893 3855
           </a>
         </div>
       </div>

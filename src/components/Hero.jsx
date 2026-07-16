@@ -75,7 +75,7 @@ export default function Hero() {
               />
             </a>
             <a
-              href="https://wa.me/2349031347876"
+              href="https://wa.me/2348138933855"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 text-white font-semibold rounded-xl border border-white/20 hover:bg-white/20 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5"

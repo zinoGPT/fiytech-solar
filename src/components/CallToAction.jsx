@@ -30,7 +30,7 @@ export default function CallToAction() {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="tel:+2349031347876"
+            href="tel:+2348138933855"
             className="group inline-flex items-center justify-center gap-3 px-10 py-5 bg-fiy-orange text-white font-bold text-lg rounded-xl hover:bg-fiy-orange-light transition-all duration-300 hover:shadow-lg hover:shadow-fiy-orange/25 hover:-translate-y-0.5"
           >
             Book a Free Consultation
@@ -40,7 +40,7 @@ export default function CallToAction() {
             />
           </a>
           <a
-            href="https://wa.me/2349031347876"
+            href="https://wa.me/2348138933855"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-3 px-10 py-5 bg-white/10 text-white font-bold text-lg rounded-xl border border-white/25 hover:bg-white/20 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5"
@@ -52,14 +52,14 @@ export default function CallToAction() {
 
         <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-6 text-white/60">
           <a
-            href="tel:+2349031347876"
+            href="tel:+2348138933855"
             className="flex items-center gap-2 hover:text-white transition-colors"
           >
             <Phone size={16} />
-            <span>+234 903 134 7876</span>
+            <span>+234 813 893 3855</span>
           </a>
           <span className="hidden sm:block w-1 h-1 bg-white/30 rounded-full" />
-          <span>32 Darlington Street, Mokola, Ibadan</span>
+          <span>32 Darlington St, Mokola Hill, Ibadan</span>
         </div>
       </div>
     </section>
